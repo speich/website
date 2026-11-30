@@ -119,7 +119,12 @@ const jsFiles = [
     "put-selector/put.js"
 ].filter((file) =>
     !file.endsWith("compile.js") &&
-    !file.endsWith("configNode.js")
+    !file.endsWith("configNode.js") &&
+    // Already-minified or ESM distribution files must be shipped untouched:
+    // re-minifying strips their module format and named exports, which breaks
+    // the browser's import statement (e.g. photoswipe-lightbox.esm.js).
+    !file.includes(".min.") &&
+    !file.includes(".esm.")
 );
 
 // Gather ALL css files from the copied trees, not just a few chosen ones:
@@ -130,7 +135,7 @@ const cssFiles = [
     ...collect("dojo", ".css"),
     ...collect("photoswipe", ".css"),
     ...collect("prismjs/themes", ".css")
-];
+].filter((file) => !file.includes(".min."));
 
 sanitizeCss(cssFiles);
 
