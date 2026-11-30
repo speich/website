@@ -90,6 +90,8 @@ await Promise.all([
     copy("node_modules/dojox/**/*", "dojo/dojox", 2, ["/tests/", "/testsDOH/", "/demos/", "/testing/"], [".md", ".json", ".less"]),
     copy("node_modules/jquery/dist/*", "jquery", 3, [], [".map"]),
     copy("node_modules/photoswipe/dist/**/*", "photoswipe", 3, [], [".map"]),
+    // typeahead: photo.js imports from .../package/dist/... (legacy path layout)
+    copy("node_modules/typeahead-standalone/dist/**/*", "typeahead-standalone/package/dist", 3, [], [".map", ".d.ts"]),
     copy("node_modules/prismjs/**/*", "prismjs", 2, [], [".md", ".map"]),
     copy("node_modules/remoteFileExplorer/**/*", "remoteFileExplorer", 2, [], [".md", ".json"]),
     copy("node_modules/xstyle/**/*", "xstyle", 2, ["/build/", "/test/"], [".md", ".json"]),
