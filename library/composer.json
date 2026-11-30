@@ -3,7 +3,7 @@
     "roave/security-advisories": "dev-latest"
   },
   "require": {
-    "speich/websitetemplate": "dev-master",
+    "speich/websitetemplate": "dev-dev",
     "ext-sqlite3": "*",
     "ext-pdo": "*",
     "ext-json": "*",
@@ -16,25 +16,30 @@
     "psr-4": {
       "speich\\": "../scripts/php/class",
       "PhotoDb\\": "../photo/photodb/scripts/php",
-      "WebsiteTemplate\\": "vendor/speich/websitetemplate/scripts/php"
+      "WebsiteTemplate\\": "vendor/speich/websitetemplate/scripts/php",
+      "remoteFileExplorer\\": "remoteFileExplorer/php/class"
     }
   },
   "config": {
     "platform": {
-      "php": "8.5"
+      "php": "8.5.13"
     },
     "preferred-install": "dist",
     "optimize-autoloader": true,
     "sort-packages": true,
-    "github-protocols": ["https"]
+    "github-protocols": [
+      "https"
+    ]
   },
   "repositories": [
     {
       "type": "vcs",
-      "url": "https://github.com/speich/WebsiteTemplate"
+      "url": "https://github.com/speich/WebsiteTemplate.git"
     }
   ],
   "name": "speich.net/website",
   "description": "Dependencies for the website www.speich.net",
-  "license": ["CC-BY-NC-SA-4.0"]
+  "license": [
+    "CC-BY-NC-SA-4.0"
+  ]
 }

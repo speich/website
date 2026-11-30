@@ -8,14 +8,10 @@
       <sourceFolder url="file://$MODULE_DIR$/wp/wp-includes/sodium_compat/tests" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/library/spec" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/tests" isTestSource="true" />
-      <excludeFolder url="file://$MODULE_DIR$/library/vendor/composer" />
       <excludeFolder url="file://$MODULE_DIR$/.idea/dataSources" />
-      <excludeFolder url="file://$MODULE_DIR$/wp/wp-content/languages" />
-      <excludeFolder url="file://$MODULE_DIR$/wp/wp-content/plugins" />
-      <excludeFolder url="file://$MODULE_DIR$/wp/wp-content/themes/twentynineteen" />
-      <excludeFolder url="file://$MODULE_DIR$/wp/wp-content/themes/twentytwentyone" />
       <excludeFolder url="file://$MODULE_DIR$/library" />
       <excludeFolder url="file://$MODULE_DIR$/cgi" />
+      <excludeFolder url="file://$MODULE_DIR$/wp" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

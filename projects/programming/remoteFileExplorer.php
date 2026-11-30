@@ -1,6 +1,4 @@
-<?php require_once __DIR__.'/../../scripts/php/inc_script.php';
-$sideNav->arrItem[1]->setActive();
-?>
+<?php require_once __DIR__.'/../../scripts/php/inc_script.php'; $sideNav->arrItem[1]->setActive(); ?>
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
@@ -39,7 +37,7 @@ $sideNav->arrItem[1]->setActive();
 			'dojo/dnd/Selector': 'rfe/dnd/Selector'
 		}
 	}"></script>
-<script src="/projects/programming/remoteFileExplorer.min.js"></script>
+<script src="/projects/programming/remoteFileExplorer.js"></script>
 <?php echo $bodyEnd->render(); ?>
 </body>
 </html>
